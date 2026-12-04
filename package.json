@@ -1,6 +1,6 @@
 {
   "name": "np-init-cli",
-  "version": "2.1.10",
+  "version": "2.1.11",
   "description": "CLI for starting a new npm package.",
   "main": "cli.js",
   "bin": {
